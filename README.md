@@ -13,14 +13,14 @@ Todo el proyecto está en la carpeta `Proyecto_Catalogo/` (también comprimida e
 ## Compilar y ejecutar
 ```
 cd Proyecto_Catalogo
-gcc -Wall -Wextra -std=c99 -o catalogo main.c funciones.c
-./catalogo                    # busca ID 107 y categoría "Medicion"
-./catalogo 102 "Taller"       # ID y categoría a elección
+gcc -Wall -o catalogo main.c funciones.c
+./catalogo
 ```
+El programa pide el ID y la categoría a buscar (para el ejemplo del enunciado: `107` y `Medicion`).
 
 ## Qué hace
 1. Crea `catalogo.txt` (si no existe) y lee los registros `id;nombre;categoria;cantidad;precio`.
-2. Guarda los datos en arreglos paralelos con memoria dinámica (`malloc`/`calloc`).
+2. Guarda los datos en arreglos paralelos con memoria dinámica (`malloc`).
 3. Muestra el catálogo.
 4. Ordena por ID ascendente con **Insertion Sort** (también están implementados Selection Sort y Bubble Sort).
 5. Busca por ID con **búsqueda binaria iterativa** (válida porque el arreglo ya está ordenado por ID).
