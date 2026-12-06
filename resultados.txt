@@ -1,0 +1,20 @@
+OK>OK
+5 registros cargados en memoria dinamica.
+
+-- Catalogo ordenado por ID (Insertion Sort) --
+ID: 101 | Cable HDMI 2.0 | Conectividad | Stock: 45 | Precio: $5990
+ID: 102 | Pasta Termica 4g | Refrigeracion | Stock: 30 | Precio: $4500
+ID: 104 | Fuente de poder 500W | Energia | Stock: 12 | Precio: $34990
+ID: 107 | Soldador Cautin 60W | Taller | Stock: 6 | Precio: $15990
+ID: 109 | Multimetro Digital | Medicion | Stock: 8 | Precio: $24990
+
+-- Busqueda Binaria Iterativa (ID = 107) --
+Resultado: Encontrado en indice 3 (comparaciones: 3)
+->Soldador Cautin 60W (15990, Stock: 6)
+
+-- Busqueda (Categoria = "Medicion") --
+Resultado: Encontrado en indice 4 (comparaciones: 5)
+->Multimetro Digital (24990, Stock: 8)
+OK>OK
+Memoria liberada correctamente.
+Fin del programa.
