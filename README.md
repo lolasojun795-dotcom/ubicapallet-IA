@@ -2,13 +2,17 @@
 
 Gestión de un catálogo mediante algoritmos de ordenamiento y búsqueda en C.
 
+Todo el proyecto está en la carpeta `Proyecto_Catalogo/` (también comprimida en `Proyecto_Catalogo.zip`).
+
 ## Archivos a entregar
 - `main.c`, `funciones.h`, `funciones.c` — código fuente
 - `catalogo.txt` — archivo de entrada (el programa lo crea si no existe)
 - `resultados.txt` — salida generada por el programa
+- `Explicacion_de_codigo.md` — explicación línea por línea del código (para estudiar, no se entrega)
 
 ## Compilar y ejecutar
 ```
+cd Proyecto_Catalogo
 gcc -Wall -Wextra -std=c99 -o catalogo main.c funciones.c
 ./catalogo                    # busca ID 107 y categoría "Medicion"
 ./catalogo 102 "Taller"       # ID y categoría a elección
